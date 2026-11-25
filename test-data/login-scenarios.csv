@@ -1,0 +1,7 @@
+case,email,password,expected
+valid customer,customer2@practicesoftwaretesting.com,welcome01,success
+wrong password,customer2@practicesoftwaretesting.com,wrong-password,Invalid email or password
+unknown user,nobody@example.com,welcome01,Invalid email or password
+empty email,,welcome01,Email is required
+empty password,customer2@practicesoftwaretesting.com,,Password is required
+invalid email format,not-an-email,welcome01,Email format is invalid

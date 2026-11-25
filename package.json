@@ -1,0 +1,27 @@
+{
+  "name": "playwright-ecommerce-e2e",
+  "version": "1.0.0",
+  "description": "End-to-end test automation for an e-commerce flow (login, search, cart, checkout, payment) with Playwright, TypeScript, Page Object Model and data-driven tests.",
+  "private": true,
+  "scripts": {
+    "app:up": "docker compose up -d && docker compose exec laravel-api php artisan migrate:fresh --seed --force",
+    "app:down": "docker compose down -v",
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:visual": "playwright test --project=visual",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "visual:update": "playwright test --project=visual --update-snapshots",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["playwright", "typescript", "e2e", "page-object-model", "data-driven-testing", "visual-regression"],
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.10",
+    "csv-parse": "^7.0.3",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,5 @@
+case,searchTerm,product,quantity,country,postalCode,houseNumber,paymentMethod,installments,giftCardNumber,validationCode
+cash on delivery - Netherlands,pliers,Combination Pliers,1,NL,1012AB,10,cash-on-delivery,,,
+buy now pay later 3x - Brazil,hammer,Claw Hammer,2,BR,01310-100,1578,buy-now-pay-later,3,,
+buy now pay later 12x - Germany,saw,Wood Saw,3,DE,10115,5,buy-now-pay-later,12,,
+gift card - United States,screwdriver,Phillips Screwdriver,1,US,10001,350,gift-card,,TESTGIFTCARD0001,TEST

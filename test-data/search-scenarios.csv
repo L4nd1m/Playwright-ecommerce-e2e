@@ -1,0 +1,5 @@
+term,expectedCount,mustContain
+pliers,4,Combination Pliers
+hammer,6,Claw Hammer
+saw,2,Wood Saw
+screwdriver,2,Phillips Screwdriver
